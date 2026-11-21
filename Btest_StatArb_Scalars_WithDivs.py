@@ -4,22 +4,15 @@ import numpy as np
 import pandas as pd
 import xlwings as xw
 
-SYMBOL_GROUPS = (  # Each pair is (lo/non-anchor, hi/anchor).  
-
-('KBE', 'KRE'),
-('PPA', 'ITA'),
-('PKB', 'ITB'),
-('SOXX', 'SMH'),
-('IHE', 'PJP'),
-('PXE', 'IEO'),
-('IEZ', 'OIH'),
-('FTXR', 'IYT'),
-('IBB', 'BBH'),
-
-)
 
 
 PRICES_FILENAME = "industry" + ".csv"
+SYMBOL_GROUPS = (  # Each pair is (lo/non-anchor, hi/anchor).  
+
+('ITA', 'PPA'),
+
+)
+
 
 START_DATE = pd.Timestamp("2026-01-01")
 END_DATE = pd.Timestamp("2026-11-01")
