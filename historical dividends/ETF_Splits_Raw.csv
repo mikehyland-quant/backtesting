@@ -1,0 +1,16 @@
+my_fi_name,split_date,split_ratio,source
+FWONA,2023-07-20,1.018,Yahoo Finance
+FWONK,2023-07-20,1.017,Yahoo Finance
+GOOG,2022-07-18,20.0,Yahoo Finance
+GOOGL,2022-07-18,20.0,Yahoo Finance
+HEI,2017-04-19,1.25,Yahoo Finance
+HEI,2018-01-18,1.25,Yahoo Finance
+HEI,2018-06-28,1.25,Yahoo Finance
+LBTYA,2024-11-13,1.941,Yahoo Finance
+LBTYK,2024-11-13,1.91,Yahoo Finance
+LEN,2017-11-09,1.017,Yahoo Finance
+LEN,2025-01-21,1.033,Yahoo Finance
+LILA,2020-09-11,1.061,Yahoo Finance
+LILA,2026-06-17,1.472,Yahoo Finance
+LILAK,2020-09-11,1.062,Yahoo Finance
+LILAK,2026-06-17,1.472,Yahoo Finance

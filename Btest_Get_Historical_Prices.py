@@ -3,31 +3,25 @@
 # ============================================================
 
 symbols = [
+    
+'SCHH',
+'ICF', 
+'USRT',
+'BBRE'
 
-'KBE', 'KRE',
-'PPA', 'ITA',
-'PKB', 'ITB',
-'SOXX', 'SMH',
-'IHE', 'PJP',
-'PXE', 'IEO',
-'IEZ', 'OIH',
-'FTXR', 'IYT',
-'IBB', 'BBH',
-
-
-]
+ ]
 
 # conIds = [320106059, 641561653]
 
 # filename = f"{'_'.join(symbols)}.csv"
-filename = "industry" + ".csv"
+filename = "FIXED INCOME 3" + ".csv"
 output_directory_name = "historical prices"
 
 # ============================================================
 # CHOOSE BETWEEN VARIABLE GROUPS
 # ============================================================
 
-lookback_period = "5 Y"
+lookback_period = "20 Y"
 length_of_each_period = "1 day"
 use_regular_trading_hours = True
 
@@ -35,7 +29,7 @@ use_regular_trading_hours = True
 # length_of_each_period = "1 day"
 # use_regular_trading_hours = True
 
-prices_to_use = "TRADES"
+prices_to_use = "TRADES"  # CHOICES BELOW
 
 # ============================================================
 # CHOICES:

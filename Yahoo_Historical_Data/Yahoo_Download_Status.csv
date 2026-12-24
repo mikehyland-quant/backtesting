@@ -1,0 +1,5 @@
+my_fi_name,yahoo_symbol,status,first_date,last_date,observations,missing_closes,dividend_events,split_events,error
+SCHH,SCHH,SUCCESS,2016-12-01,2026-12-07,2517,0,42,1,
+ICF,ICF,SUCCESS,2016-12-01,2026-12-07,2517,0,41,1,
+USRT,USRT,SUCCESS,2016-12-01,2026-12-07,2517,0,40,0,
+BBRE,BBRE,SUCCESS,2018-06-18,2026-12-07,2130,0,34,0,
